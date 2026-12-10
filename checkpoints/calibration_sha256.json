@@ -1,0 +1,17 @@
+{
+  "weights/n24/mixed/SOAP_CVAE/2026111601/calibration.json": "16853a74197738eb1ba74e45e081baa1c934f936c959334cb70e43463414a5f3",
+  "weights/n24/mixed/SOAP_CVAE/2026111602/calibration.json": "515669b31cef388237ccfd26190791f7dfe328d591f1352f4108c7ec6b7b02dc",
+  "weights/n24/mixed/SOAP_CVAE/2026111603/calibration.json": "af16131bb57e84e085ec3b750625428cb12ba02232c01f95fbd3200263b2233b",
+  "weights/n24/mixed/SOAP_CVAE/2026111604/calibration.json": "56c4979bff58f3e28d480d96f8983a8ed760c5fe96b47877a23bcd63636d456d",
+  "weights/n24/mixed/SOAP_CVAE/2026111605/calibration.json": "9d1ba850a3807c70ffba17977ab503d205b530c79587fab4688e80b7da6a4838",
+  "weights/n24/uma/SOAP_CVAE/2026111601/calibration.json": "b3875749bfdc1a9ad740249595fb0c1847cfe7807f2ee31e4c33e726515d9dff",
+  "weights/n24/uma/SOAP_CVAE/2026111602/calibration.json": "137dcae31a9a7c03c0b6fa0db81d7699787d8c4a38175e16e900d536bf601af2",
+  "weights/n24/uma/SOAP_CVAE/2026111603/calibration.json": "9c93d286da2a5a943d290861d5df23ae68df4589b975e9fbc25aed263db5c681",
+  "weights/n24/uma/SOAP_CVAE/2026111604/calibration.json": "906ad0a291590511e4723c782a3e72301a20e8224fc1cc56895144c2d4498f76",
+  "weights/n24/uma/SOAP_CVAE/2026111605/calibration.json": "bba1d62703c7ca8d017bf5996ba95e25670f52ba159db024086473f1a7e9aa48",
+  "weights/n24/mace/SOAP_CVAE/2026111601/calibration.json": "ed20996bcf398889dfcdadfefe9dfdea41f81fdf3bf0d31b484342729ae3d41e",
+  "weights/n24/mace/SOAP_CVAE/2026111602/calibration.json": "16aa4ee2ac39485a8bcaa2b51d39ed84aed82e4eafc04b96021002210987eece",
+  "weights/n24/mace/SOAP_CVAE/2026111603/calibration.json": "c4d343b87fd1919ed320e313caf11e079471d0cd3174229accdcd703e107032a",
+  "weights/n24/mace/SOAP_CVAE/2026111604/calibration.json": "41071d58bc41b5fe3d3e1e4652ae01065c319d600b9f30f71cc94d1a235d6ee3",
+  "weights/n24/mace/SOAP_CVAE/2026111605/calibration.json": "5191eebbd0225c5e2177f7528c2935bb6b9f98b4eca594d3b29a6c1312310cf2"
+}

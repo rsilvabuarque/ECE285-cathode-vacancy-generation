@@ -1,0 +1,14 @@
+{
+  "source_sha256": "5476c7420674f5f7934a5c3e3506839f3145d7a4794fc8d9caf8bda99fbc270e",
+  "output_sha256": "e29715ded0739647f9b3ce7969f68ad5139905ea80b9d90bd4730c8886c6842f",
+  "target": "Li",
+  "target_sites": 24,
+  "atoms": 96,
+  "retained_operations": 288,
+  "distinct_target_permutations": 288,
+  "maximum_match_residual_A": 1.5589160075474037e-08,
+  "symprec_A": 1e-05,
+  "spglib": "2.6.0",
+  "permutation_group_verified": true,
+  "scope": "Operations of this periodic pristine parent; does not identify phases or electronic/magnetic equivalence"
+}

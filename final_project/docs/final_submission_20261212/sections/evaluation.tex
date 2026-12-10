@@ -1,0 +1,57 @@
+\subsection{Evaluation and assessment boundaries}
+\label{sec:evaluation}
+For request $c$ with energy interval $I_c$, let $\mathcal G_c(B)$ denote the
+set of canonical orbits encountered in $B$ raw attempts. Let $\mathcal A_c$
+contain eligible, nontraining orbits under that experiment's frozen exclusions.
+Our primary yield is
+\begin{equation}
+Y_c(B)=\frac{\left|\left\{g\in\mathcal G_c(B)\cap\mathcal A_c:
+ e(g)\in I_c\right\}\right|}{B}.
+\label{eq:useful-yield}
+\end{equation}
+Each qualifying orbit counts once per request. Novelty is defined relative to
+the declared training and history exclusions. All attempts contribute to
+$B$, including repeats and proposals outside the eligible set. For the main
+24-site comparison, excluding TRAIN leaves $9{,}856-2{,}048=7{,}808$ eligible
+SEARCH orbits.
+
+For energy alone, we request the midpoints of nine equal intervals in TRAIN
+percentile rank. A request for the median, for example, earns credit for an
+eligible mask whose energy lies above the 44.4th and at or below the 55.6th
+TRAIN percentile (exact boundaries $4/9$ and $5/9$). The lowest and highest
+windows extend beyond the observed training energies. Even the three-label
+baseline is scored on these nine windows. For the median request it sees
+only the label MIDDLE. We draw 512 masks per request, or 4,608 per fit.
+
+\paragraph{Joint energy and layer order.}
+\label{par:joint-order}
+Two masks with the same number of Li atoms can distribute them evenly among
+layers or concentrate them in a few layers. We measure one such pattern with
+the dimensionless power of the first Fourier mode along the layer normal,
+$P(o)=|\sum_i(o_i-x)\exp(2\pi\mathrm{i}h_i)|^2/n^2$, where $h_i$ is the
+fractional height of site $i$ in the periodic cell. Layers with the same
+occupancy fraction give zero power; a modulation at this wavelength raises
+it. Different patterns can have the same power. Within each reference's
+TRAIN energy window we request low order ($P$ at or below its 25th
+percentile) or high order ($P$ at or above its 75th), including ties.
+For each of the $9\times2=18$ requests, Eq.~\eqref{eq:useful-yield}
+counts only orbits that also meet the order criterion. We average the
+18 yields equally, using 512 attempts each, or 9,216 per fit.
+
+The six Li planes of this parent are equally spaced. For the final joint
+score we use their exact heights $h_i=\ell_i/6$ with $\ell_i=0,\ldots,5$.
+The original implementation used the decimal coordinates in the structure
+file. Those coordinates split some physically tied values of $P$ across a
+quartile boundary. Ties are common: in the middle mixed-reference energy
+window, 90 of 228 TRAIN masks share the lower order quartile. We recomputed
+the order quartiles on TRAIN and rescored the same 414,720 joint attempts
+after generation. The exact-plane score is invariant under all 288 parent
+permutations. The generators, requests sent to them, and energy windows
+are those of the original experiment.
+
+TRAIN determines feature scaling, quantiles, probe directions, and
+calibrated latent proposals. We evaluate generated masks on the regularly
+inspected SEARCH development pool. The separate TEST partition remains
+sealed. We report means and sample standard deviations over five paired
+fits or proposal replicates, with three for the denoiser comparison.
+For two methods, we first take the difference within each matched seed.

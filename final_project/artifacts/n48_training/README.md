@@ -1,0 +1,5 @@
+# 48-site development training inputs
+
+The released survey contains the original 40,157 TRAIN and 4,967 VAL masks at 12, 24 and 36 retained Li. Their scalar energies (eV/atom) come from UMA at unrelaxed deletion geometries. Each row has an occupancy vector, Li count, energy, sampling weight, split, ID and canonical vacancy-mask key. The parent carries the lattice, coordinates, site order and parent-preserving permutations. The data hash and derivation are in [provenance.json](provenance.json). The frozen cutoff files preserve TRAIN-derived broad class thresholds and reference metadata. The MACE cutoff file belongs to the original MACE assessment; this NPZ contains UMA training energies.
+
+The original dataset included 5,123 protected TEST orbits. They are excluded here. The nine-window endpoint study for the 24-site cell uses separate data. Historical 48-site results are provided as aggregate and per-fit measurements; regenerating the original held-out yield would additionally require its frozen known-mask history, original proposals and teacher scores.

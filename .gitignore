@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+
+checkpoints/weights/
+checkpoints/*.zip
+checkpoints/soap-posterior-*.npz

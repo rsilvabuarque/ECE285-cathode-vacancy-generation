@@ -1,0 +1,41 @@
+\subsection{Count-constrained autoregressive generation}
+\label{sec:model}
+Both neural generators set the occupancy of the $M$ sites one at a time in a
+fixed order. By the chain rule,
+\begin{equation}
+p_\theta(o\mid c,z)=\prod_{i=1}^{M}p_\theta(o_i\mid o_{<i},c,z),
+\label{eq:ar-factor}
+\end{equation}
+where $o_{<i}$ is the prefix and $z$ is present only in the CVAE. A gated
+recurrent unit (GRU) computes each factor, updating its hidden state from the
+previous decision, the request, the number of Li atoms left to place, and radial
+neighbor summaries of site $i$. These give the fractions of periodic neighbors
+in each shell that are occupied, vacant or still unassigned given the prefix. If no Li atoms remain,
+site $i$ is forced vacant; if the remaining count equals the sites left, it is
+forced occupied. Forced decisions have probability one and zero negative log
+likelihood (NLL). Otherwise we draw a Bernoulli outcome. Fitting uses the true
+TRAIN prefix (teacher forcing); generation uses the model's own samples.
+
+\paragraph{AR and CVAE.} The AR model fits Eq.~\eqref{eq:ar-factor} without $z$
+by minimizing the Bernoulli NLL over unforced sites. The CVAE's encoder reads
+the full mask on a periodic graph. Two message-passing layers combine
+information from neighboring atoms and candidate Li sites, weighted by
+distance. We average the features separately over the candidate Li sites
+and the Co/O host, then combine both averages with the request to obtain
+$q_\phi(z\mid o,c)=\mathcal N(\mu_\phi,\operatorname{diag}\sigma^2_\phi)$. We
+draw $z=\mu_\phi+\sigma_\phi\odot\epsilon$, $\epsilon\sim\mathcal N(0,I)$, pass
+it to the decoder at every site, and minimize
+\begin{equation}
+\E_{q_\phi(z\mid o,c)}\!\left[-\log p_\theta(o\mid c,z)\right]
++\beta\,\KL\!\left(q_\phi(z\mid o,c)\,\Vert\,\mathcal N(0,I)\right),
+\label{eq:cvae-loss}
+\end{equation}
+with $\beta$ annealed to $0.1$. Generation draws $z\sim\mathcal N(0,I)$ and then
+samples sites as in AR. The matched AR uses the same radial decoder without $z$
+or the KL term. In the 24-site study, $D=2$; both models use width 64, batch
+512, Adam, 4,000 updates and the terminal checkpoint.
+
+\paragraph{Non-neural baselines.} \emph{Uniform fixed-count sampling} picks $n$
+of the $M$ sites at random. \emph{One-swap mutation} takes a TRAIN mask in the
+requested window and exchanges one occupied and one vacant site. All methods
+receive equal attempts and are scored with Eq.~\eqref{eq:useful-yield}.

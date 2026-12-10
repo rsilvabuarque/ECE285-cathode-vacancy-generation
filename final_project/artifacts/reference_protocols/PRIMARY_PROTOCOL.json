@@ -1,0 +1,17 @@
+{
+  "status": "FROZEN_BEFORE_PRIMARY_HALF_REFERENCE",
+  "created_unix": 1794643186.4663303,
+  "fmax_eV_A": 0.002,
+  "maximum_steps": 2000,
+  "maximum_step_A": 0.15,
+  "case_wall_seconds": 240,
+  "cell": "fixed exact ideal parent",
+  "precision": "FP32 MLIP / TF32 disabled; ASE coordinates and outputs retained float64",
+  "decision": "Use tightest evaluated force target because .02\u2192.01 and .005\u2192.002 endpoint energy refinements were material on the total-cell kBT scale. All52geometry-only pilot cases/model converged at.002 with no tested within-count pair-orderchanges. No claimthat.002 establishes rigorous energy/global-minimum convergence.",
+  "pilot_receipts": {
+    "/global/cfs/cdirs/m5397/rsb/2026/classes/ECE285/final_project/runs/enumerable_20261114/reference/refinement_analysis/receipt.json": "d54bf3dcc69e8da4ba5d6db0bb928db3ff1783c21430d009bf489249c7cc7949",
+    "/global/cfs/cdirs/m5397/rsb/2026/classes/ECE285/final_project/runs/enumerable_20261114/reference/refinement_tight_analysis/receipt.json": "5724c1bdb653c9c9f6ff6d4cb13185634ff80daf4d46fec7cb9491bb1c691717"
+  },
+  "reference_scope": "Finite initial-mask catalogue and declared optimization map; not all basins/phases/spins/periodicities",
+  "planned_sensitivity": "Bounded tighter and symmetry-breaking multistart check after required fullhalf/reference labels; retainranking/tie uncertainty"
+}

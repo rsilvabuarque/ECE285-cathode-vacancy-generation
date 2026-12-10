@@ -1,0 +1,40 @@
+{
+  "schema": 2,
+  "search_draws_sha256": "851c31d8ee79310aabed1fd750695d5a03010bb03045975672331c2417913ffd",
+  "sources_sha256": "d7924a1c84edd0b5c9ab69c5d87af6cbe540b871e008bc799df807914267c161",
+  "search_reference_sha256": {
+    "mixed": "65780a30c5f5f8f92107cc8345d9005994c5f7d3e321e81ea72e5955e49fcf5f",
+    "uma": "ebcc0376b6a6305250d00f0e30bf8366da2b2805150aad18368763699d085bb4",
+    "mace": "e1c5efc2553cc03d839d0689c12edb3fb2829d64827f33a1f4f1657ff10ae442"
+  },
+  "missing_row": -1,
+  "energy_methods": [
+    "uniform_fixed_count",
+    "training_interval_one_swap",
+    "AR_continuous_percentile",
+    "CVAE_D2_continuous_percentile",
+    "AR_multibin",
+    "CVAE_D2_multibin"
+  ],
+  "joint_methods": [
+    "SOAP_CVAE",
+    "SOAP_CVAE_calibrated",
+    "Explicit_AR"
+  ],
+  "references": [
+    "mixed",
+    "uma",
+    "mace"
+  ],
+  "seeds": [
+    2026111601,
+    2026111602,
+    2026111603,
+    2026111604,
+    2026111605
+  ],
+  "order_levels": [
+    "q25",
+    "q75"
+  ]
+}

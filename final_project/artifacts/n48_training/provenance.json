@@ -1,0 +1,16 @@
+{
+  "source_commit": "fcef9d0b7e46ea0694b14d595560bbdefbefefa8",
+  "source": "final_project/artifacts/current/improvement_v1/training_round0.npz",
+  "source_sha256": "d2c8fffa90628660400420fbb4d81566335578bb18fab49f20b0018d4e31a465",
+  "reference": "UMA-S-1.2.1 / omat single point at fixed O3 parent coordinates after Li deletion",
+  "train_count": 40157,
+  "validation_count": 4967,
+  "counts": [
+    12,
+    24,
+    36
+  ],
+  "parent_sha256": "ae8f8bc8d7e767165b0172b396e3c723b15e09f4b79429ac01b7c78fd4741e95",
+  "learning_sha256": "a1863a085be37c5abb50bddcd595afea974e7e80ebc7e4e1508ea6593655854c",
+  "selection": "Original row order, split \u2208 {train,val}. Retained occupancy, n_Li, energy_eV_atom, split, weight, structure_ids, canonical_masks. Embedded hash of published parent. No held-out rows."
+}

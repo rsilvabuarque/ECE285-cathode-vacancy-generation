@@ -1,0 +1,10 @@
+{
+  "source_commit": "8d1a4b75ec7b237313f3c96dedc19a9870a2cce5",
+  "source_project": "final_project",
+  "files": {
+    "src/cathode_cvae/enumerable_reference.py": "9bb3667b77196ee6d5b4eaaff8363d3f74ed8bff9dc6c0346a3b476f8b22ae50",
+    "scripts/enumerable_20261114/reference/prepare.py": "1029293a8fc7bb8a65aa4679824fd7b179611999c1eb988437731bc6dc74e783",
+    "scripts/enumerable_20261114/reference/run.py": "c8051a02147f1d9eaf803d7479c72607a024c50a6839cd1a82550700025aac5f",
+    "scripts/enumerable_20261114/reference/score_geometry.py": "b1953c37fa9eeac881c2c109949a002fe0aeee5e969f1e3ede66c6aaff7e70b3"
+  }
+}

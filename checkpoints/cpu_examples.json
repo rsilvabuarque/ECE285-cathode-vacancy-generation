@@ -1,0 +1,447 @@
+[
+  {
+    "reference": "mixed",
+    "method": "CVAE_D2_continuous_percentile",
+    "fit_seed": 2026111601,
+    "window": 4,
+    "order": null,
+    "order_power_cutoff": null,
+    "attempts": 8,
+    "valid": 8,
+    "distinct_novel": 4,
+    "distinct_qualifying": 2,
+    "yield_percent": 25.0,
+    "sites": 24,
+    "occupied": 12,
+    "shape": [
+      8,
+      24
+    ],
+    "occupancy_sha256": "4b8a42979f01a764ff62fca1bb771b382cef745045dddeb855e2410b644f12c3",
+    "calibrated": false,
+    "archived_GPU_occupancy_sha256": "4b8a42979f01a764ff62fca1bb771b382cef745045dddeb855e2410b644f12c3"
+  },
+  {
+    "reference": "uma",
+    "method": "AR_continuous_percentile",
+    "fit_seed": 2026111601,
+    "window": 4,
+    "order": null,
+    "order_power_cutoff": null,
+    "attempts": 8,
+    "valid": 8,
+    "distinct_novel": 2,
+    "distinct_qualifying": 1,
+    "yield_percent": 12.5,
+    "sites": 24,
+    "occupied": 12,
+    "shape": [
+      8,
+      24
+    ],
+    "occupancy_sha256": "8f593ff5a34468a8064f2375213546b7deaee2778f9385ed9abdd01d4641cf49",
+    "calibrated": false,
+    "archived_GPU_occupancy_sha256": "8f593ff5a34468a8064f2375213546b7deaee2778f9385ed9abdd01d4641cf49"
+  },
+  {
+    "reference": "mace",
+    "method": "CVAE_D2_multibin",
+    "fit_seed": 2026111601,
+    "window": 4,
+    "order": null,
+    "order_power_cutoff": null,
+    "attempts": 8,
+    "valid": 8,
+    "distinct_novel": 3,
+    "distinct_qualifying": 1,
+    "yield_percent": 12.5,
+    "sites": 24,
+    "occupied": 12,
+    "shape": [
+      8,
+      24
+    ],
+    "occupancy_sha256": "6699538de8ef08d35fe2238e98a33f31c1edae3fd96b72a8af23826c4f2700f4",
+    "calibrated": false,
+    "archived_GPU_occupancy_sha256": "6699538de8ef08d35fe2238e98a33f31c1edae3fd96b72a8af23826c4f2700f4"
+  },
+  {
+    "reference": "mixed",
+    "method": "Local_Free_Nats",
+    "fit_seed": 2026111601,
+    "window": 4,
+    "order": null,
+    "order_power_cutoff": null,
+    "attempts": 8,
+    "valid": 8,
+    "distinct_novel": 8,
+    "distinct_qualifying": 2,
+    "yield_percent": 25.0,
+    "sites": 24,
+    "occupied": 12,
+    "shape": [
+      8,
+      24
+    ],
+    "occupancy_sha256": "cbac5037ef59388f05082ca8b7285b38415e7ebfccb9f53ffc743e534114fbc4",
+    "calibrated": false,
+    "archived_GPU_occupancy_sha256": "cbac5037ef59388f05082ca8b7285b38415e7ebfccb9f53ffc743e534114fbc4"
+  },
+  {
+    "reference": "uma",
+    "method": "Hierarchical_CVAE",
+    "fit_seed": 2026111601,
+    "window": 4,
+    "order": null,
+    "order_power_cutoff": null,
+    "attempts": 8,
+    "valid": 8,
+    "distinct_novel": 5,
+    "distinct_qualifying": 2,
+    "yield_percent": 25.0,
+    "sites": 24,
+    "occupied": 12,
+    "shape": [
+      8,
+      24
+    ],
+    "occupancy_sha256": "746736d897251269fbdcc901c31e25610b3a5ed476d72e68f89e75dab9369822",
+    "calibrated": false,
+    "archived_GPU_occupancy_sha256": "746736d897251269fbdcc901c31e25610b3a5ed476d72e68f89e75dab9369822"
+  },
+  {
+    "reference": "mixed",
+    "method": "Denoiser",
+    "fit_seed": 2026111601,
+    "window": 4,
+    "order": null,
+    "order_power_cutoff": null,
+    "attempts": 8,
+    "valid": 8,
+    "distinct_novel": 6,
+    "distinct_qualifying": 0,
+    "yield_percent": 0.0,
+    "sites": 24,
+    "occupied": 12,
+    "shape": [
+      8,
+      24
+    ],
+    "occupancy_sha256": "4b71464c9ed660cb7e20f8328e56b59b5995e962fa44e07f510708976d2713e7",
+    "calibrated": false,
+    "archived_GPU_occupancy_sha256": "4b71464c9ed660cb7e20f8328e56b59b5995e962fa44e07f510708976d2713e7"
+  },
+  {
+    "reference": "mace",
+    "method": "explicit_ar",
+    "fit_seed": 2026111601,
+    "window": 4,
+    "order": "q25",
+    "order_power_cutoff": 0.006944444444444444,
+    "attempts": 8,
+    "valid": 8,
+    "distinct_novel": 5,
+    "distinct_qualifying": 2,
+    "yield_percent": 25.0,
+    "sites": 24,
+    "occupied": 12,
+    "shape": [
+      8,
+      24
+    ],
+    "occupancy_sha256": "a4a84becd06a204dfa425859bc015daf782dd141917ef2783afad995892cb61b",
+    "calibrated": false,
+    "archived_GPU_occupancy_sha256": "a4a84becd06a204dfa425859bc015daf782dd141917ef2783afad995892cb61b"
+  },
+  {
+    "reference": "mixed",
+    "method": "SOAP_CVAE",
+    "fit_seed": 2026111601,
+    "window": 4,
+    "order": "q75",
+    "order_power_cutoff": 0.04861111111111111,
+    "attempts": 8,
+    "valid": 8,
+    "distinct_novel": 6,
+    "distinct_qualifying": 1,
+    "yield_percent": 12.5,
+    "sites": 24,
+    "occupied": 12,
+    "shape": [
+      8,
+      24
+    ],
+    "occupancy_sha256": "0083c0367d1cef6eec0df3ef6f11209a3e140cb001881f1ede22066f98115d70",
+    "calibrated": false,
+    "archived_GPU_occupancy_sha256": "0083c0367d1cef6eec0df3ef6f11209a3e140cb001881f1ede22066f98115d70"
+  },
+  {
+    "reference": "mixed",
+    "method": "SOAP_CVAE",
+    "fit_seed": 2026111601,
+    "window": 4,
+    "order": "q75",
+    "order_power_cutoff": 0.04861111111111111,
+    "attempts": 8,
+    "valid": 8,
+    "distinct_novel": 8,
+    "distinct_qualifying": 2,
+    "yield_percent": 25.0,
+    "sites": 24,
+    "occupied": 12,
+    "shape": [
+      8,
+      24
+    ],
+    "occupancy_sha256": "fc686ce8d0b1407b6f4d16e18ad5c79e671311fb3d0a75b20b6d35d99bcd24c5",
+    "calibrated": true,
+    "archived_GPU_occupancy_sha256": "fc686ce8d0b1407b6f4d16e18ad5c79e671311fb3d0a75b20b6d35d99bcd24c5"
+  },
+  {
+    "reference": "uma_static",
+    "method": "d1",
+    "fit_seed": 2026111301,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      8,
+      48
+    ],
+    "occupancy_sha256": "6ca22195c813b118f9d533d9bc2d4fce9a23219d52fbda4a9873cd59191f3b90",
+    "check": "N48 valid count smoke under default middle class, no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "angle_hist_cvae",
+    "fit_seed": 2026110801,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "218fcb69189164ce5cc6baa27b67915a433e18b965b84019d62df7d74427e5ee",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "angle_hist_cvae",
+    "fit_seed": 2026110802,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "341d82b75a57255b8b91c3d4c309e42816bc076b27ddf328fa12a10961ca2ec0",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "angle_hist_cvae",
+    "fit_seed": 2026110803,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "e6cbbe645bd2695a9ec270a3cd872880b6f49a282aa3c22f6046157dd2f94f0e",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "redundant_6_cvae",
+    "fit_seed": 2026110801,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "218fcb69189164ce5cc6baa27b67915a433e18b965b84019d62df7d74427e5ee",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "redundant_6_cvae",
+    "fit_seed": 2026110802,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "1e8f86a9bcb1ae65066696a1753cf5d29642037c21cecc264a31b5284a49acbe",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "redundant_6_cvae",
+    "fit_seed": 2026110803,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "3303944dcff085d63839623940a1db801675a816a38b9579cb9a8304efb5c887",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "angular_smooth_cvae",
+    "fit_seed": 2026110801,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "218fcb69189164ce5cc6baa27b67915a433e18b965b84019d62df7d74427e5ee",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "angular_smooth_cvae",
+    "fit_seed": 2026110802,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "1e8f86a9bcb1ae65066696a1753cf5d29642037c21cecc264a31b5284a49acbe",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "angular_smooth_cvae",
+    "fit_seed": 2026110803,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "c09a4fddafd5583d079b0fe44a883d19a68498c78f396ffbd4d3837ac6211de1",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "redundant_16_cvae",
+    "fit_seed": 2026110801,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "c6a834187a5b261b9c229f4369d9e197b24d35012445e7d9dca44198220d2842",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "redundant_16_cvae",
+    "fit_seed": 2026110802,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "117d2edd300a8f9fa36f58aadd9e5d8667976d93d84e04721ae8d7f2355368d5",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "redundant_16_cvae",
+    "fit_seed": 2026110803,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "cba621bce08da8d2a4607203b7cb99092852a08238c57b06de73df37ad37398f",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "directional_l1_l2_cvae",
+    "fit_seed": 2026110801,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "b5fa24f73c4293eb93a3112794b518e4e8d3ef58f73a74d9ab5b098e275f7f26",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "directional_l1_l2_cvae",
+    "fit_seed": 2026110802,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "1e8f86a9bcb1ae65066696a1753cf5d29642037c21cecc264a31b5284a49acbe",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "directional_l1_l2_cvae",
+    "fit_seed": 2026110803,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "6443d8c02ce30a5a936f9dacda0dc63b24bd96f03565b9616343bb7609c3727b",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "redundant_6_learned_cvae",
+    "fit_seed": 2026110801,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "218fcb69189164ce5cc6baa27b67915a433e18b965b84019d62df7d74427e5ee",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "redundant_6_learned_cvae",
+    "fit_seed": 2026110802,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "b87bb7cbfc4427e11824a58683e9248e6736936d3b027bb83ad2d6b94eb5f11c",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  },
+  {
+    "reference": "uma_static",
+    "method": "redundant_6_learned_cvae",
+    "fit_seed": 2026110803,
+    "sites": 48,
+    "occupied": 24,
+    "shape": [
+      1,
+      48
+    ],
+    "occupancy_sha256": "a3de4b4f6af6bf23c6f8da5e4564a271f1a0b66922f4c99fd12de2196378fb1f",
+    "check": "Strict model load and one exact-count CPU generation, middle class; no historical byte-replay claim"
+  }
+]
