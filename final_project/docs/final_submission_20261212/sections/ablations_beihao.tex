@@ -1,14 +1,10 @@
 \section{Ablations and physical control}
 \label{sec:ablations}
-Changing the radial decoder's latent had little effect on energy-window yield
-(Sec.~\ref{sec:collapse}). Does a richer encoder give the latent a practical role?
-We ask three questions. Does a mask reconstruct better
-from its own latent than from another mask's? Does moving the latent shift
-the average layer order of generated masks? How often does an individual
-proposal meet the request? As in Sec.~\ref{sec:results}, values are for the
-mixed reference unless stated, as means and sample SDs over five paired fits.
-Where three values are listed, they are for the mixed, native UMA, and native
-MACE references in that order.
+We test whether a richer encoder helps reconstruct individual masks, steer
+mean layer order, and satisfy joint energy-and-order requests. Values are
+means and sample SDs over five paired fits unless stated. Single values
+refer to the mixed reference, and triples give mixed, native UMA and native
+MACE in that order.
 
 \paragraph{Does the richer encoder use the latent?}
 We add a learned projection of the site-level SOAP descriptors
@@ -63,14 +59,12 @@ across fits.
 \begin{figure}[t]
   \centering
   \includegraphics[width=\linewidth]{figures/soap_latent_use.pdf}
-  \caption{Latent use and energy-window yield in the 24-site benchmark under
-  each energy reference. (a) Validation KL. (b) Increase in reconstruction NLL
-  when a validation mask is decoded with a latent drawn from another mask's
-  encoder distribution in the same energy window. (c) Novel, correct-window
-  yield on the nine-request energy-only task. The window-calibrated sampler
-  keeps the trained SOAP weights and draws the latent from a Gaussian fitted
-  to each TRAIN energy window. Points and bars show means and sample standard
-  deviations over five fits.}
+  \caption{Latent use and yield under three 24-site energy references.
+  (a) Validation KL. (b) Increase in reconstruction NLL after swapping
+  validation latents within the same energy window. (c) Novel, correct-window
+  yield across nine requests. Calibration keeps the SOAP weights fixed and
+  draws from a Gaussian fitted to each TRAIN window. Points and bars give
+  means and sample SDs over five fits.}
   \label{fig:soap-latent-use}
 \end{figure}
 \paragraph{Does steering give the user the requested structures?}
@@ -140,8 +134,3 @@ no consistent improvement over their width-matched controls. This
 comparison concerns the information available while choosing sites. The SOAP
 experiment changes what the encoder can read from a complete mask during
 training.
-
-Across the three references, SOAP provided a latent direction that controlled
-mean layer order. Radial AR yielded more qualifying structures than calibrated
-SOAP on energy alone, and explicit-order AR led both SOAP samplers when users
-requested energy and order together.

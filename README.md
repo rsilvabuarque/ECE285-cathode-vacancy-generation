@@ -2,7 +2,7 @@
 
 **Ricardo Silva Buarque, Beihao Gu, and Varad Kottawar** · ECE 285, Deep Generative Models · UC San Diego, Fall 2026
 
-[Read the final paper (PDF)](final_project/docs/final_submission_20261212/main.pdf) · [Reproduce the experiments](REPRODUCE.md) · [Download trained generators](https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/tag/v1.0.0)
+[Read the eight-page report](final_project/docs/final_submission_20261212/main.pdf) · [Download the submission PDF](https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/latest/download/ECE285_final_report.pdf) · [Reproduce the experiments](REPRODUCE.md) · [Download trained generators](https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/tag/v1.0.0)
 
 We ask a generator for a pattern of occupied and vacant lithium sites with a specified Li count and energy rank. A successful proposal must represent a new crystal arrangement under periodic symmetry and fall in the requested energy window. Each distinct success counts once per request. Repeats, training masks, and off-target proposals all consume attempts. A second task asks for an energy window and a particular degree of Li ordering across layers.
 

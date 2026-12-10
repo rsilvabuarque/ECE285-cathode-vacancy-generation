@@ -9,8 +9,7 @@ p_\theta(o\mid c,z)=\prod_{i=1}^{M}p_\theta(o_i\mid o_{<i},c,z),
 where $o_{<i}$ is the prefix and $z$ is present only in the CVAE. A gated
 recurrent unit (GRU) computes each factor, updating its hidden state from the
 previous decision, the request, the number of Li atoms left to place, and radial
-neighbor summaries of site $i$. These give the fractions of periodic neighbors
-in each shell that are occupied, vacant or still unassigned given the prefix. If no Li atoms remain,
+neighbor summaries of site $i$. If no Li atoms remain,
 site $i$ is forced vacant; if the remaining count equals the sites left, it is
 forced occupied. Forced decisions have probability one and zero negative log
 likelihood (NLL). Otherwise we draw a Bernoulli outcome. Fitting uses the true

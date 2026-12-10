@@ -1,37 +1,28 @@
 \section{Discussion and conclusion}
-The 24-site comparison favors spatial, percentile-conditioned generators
-over uniform and mutation sampling. The advantage persists across three
-surrogate energy references. Scores from the same saved generator do
-depend on the reference, especially when we switch the scoring potential,
-and retraining recovers much of that difference. The 48-site study supports
-providing the decoder with distance-resolved neighbor information.
+Across all three 24-site energy references, percentile-conditioned spatial generators
+produced more qualifying configurations than uniform sampling or one-swap mutation.
+Rescoring a fixed generator changed yield most when switching the scoring
+potential, and retraining recovered much of that loss. At 48 sites, resolving
+neighbor distances improved yield.
 
-The matched generative models clarify what the latent vector contributes.
-The radial CVAE shows a small yield difference relative to AR and a weak
-yield response to zeroing the latent. With a richer structural encoder,
-a direction fitted to training masks after model training lets us steer
-the average layer ordering of generated samples. Calibrating
-latent samples by energy window improves the SOAP CVAE's energy targeting.
-Directly conditioning the AR on order still gives the highest joint yield
-among the three tested methods. The choice of generator thus depends on
-whether the objective is to use a latent representation to explore
-structural changes or to maximize the number of proposals satisfying a
-specific request.
+The radial CVAE and matched AR gave similar yields, and zeroing the radial
+latent barely changed yield. The richer SOAP encoder supported a different
+use of the latent. Moving along a direction identified after training
+shifted mean layer order. Calibrating latent draws by energy window improved
+SOAP's energy targeting. When the goal was to satisfy both an energy and an
+order request, explicitly conditioning AR on order gave the most qualifying
+proposals.
 
-Two design choices help interpret these results. The SOAP projection adds
-encoder parameters as well as structural information. A parameter-matched
-encoder with the same decoder would help separate those effects. Also,
-each TRAIN orbit contributes one energy rank, regardless of how many
-symmetry-equivalent masks it represents. A generator that spans these ranks
-can provide diverse starting arrangements for calculations. Predicting
-their equilibrium populations would additionally require multiplicities
-and a finite-temperature free-energy model.
+Two limits matter for interpretation. SOAP adds encoder parameters as well
+as structural information, so separating their effects requires a
+parameter-matched encoder with the same decoder. Each TRAIN orbit also
+contributes one energy rank regardless of its multiplicity. Spanning these
+ranks can diversify starting geometries. Predicting equilibrium populations
+requires orbit multiplicities and finite-temperature free energies.
 
-These findings concern vacancy patterns of layered LCO on surrogate-scored
-development benchmarks. They apply to the specified parent cells, symmetry
-groups, and geometry protocols. Independent DFT rankings would help
-establish how reliably the reference windows select the intended
-configurations. To assess value for potential training, one would also
-need diverse atomic displacements and strains, a held-out
-energy/force/stress comparison, and dynamics under matched operating
-conditions.
+The evidence applies to the specified O3 parent cells, symmetry groups
+and geometry protocols on MLIP-scored development data. Independent DFT
+rankings would test the physical accuracy of the energy windows. Assessing
+whether the proposals improve an interatomic potential also requires
+sampling displacements and strains, evaluating held-out energies, forces
+and stresses, and testing dynamics under matched operating conditions.

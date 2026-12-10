@@ -1,12 +1,10 @@
 \section{Data and structural representation}
-In the layered O3 structure considered here, lithium occupies sites between
-periodic cobalt--oxygen slabs. An occupation vector $o\in\{0,1\}^{M}$ records a present lithium atom as
-$o_i=1$ and a vacancy as $o_i=0$. Its retained count is $n=\sum_i o_i$, and
-$x=n/M$ is the fraction of pristine lithium remaining. The parent crystal
-defines the site order, coordinates, and periodic cell. Deleting lithium at
-zero-valued sites constructs a structure without moving its remaining atoms.
-This representation restricts the output to site ordering in the O3 host.
-The output geometry is specified by the parent coordinates and the mask.
+In the layered O3 host, the periodic parent fixes the coordinates and order
+of $M$ lithium sites between cobalt--oxygen slabs. A binary mask
+$o\in\{0,1\}^{M}$ retains lithium at sites with $o_i=1$ and removes it at
+$o_i=0$, leaving all other atoms at their parent coordinates. The model
+therefore varies site ordering within O3 at a retained lithium fraction
+$x=n/M$, where $n=\sum_i o_i$.
 
 \paragraph{N48: fixed-parent labels and latent diagnostics.}
 The Li$_{48}$Co$_{48}$O$_{96}$ parent has $M=48$ lithium sites and 144 fixed

@@ -28,11 +28,10 @@ University of California San Diego}
 \begin{figure}[t]
   \centering
   \includegraphics[width=\linewidth]{figures/workflow.pdf}
-  \caption{Each binary mask maps to a vacancy arrangement in a periodic parent lattice.
-  The feature calculation uses parent-site geometry. Relaxed endpoints supply
-  energy labels for the 24-site benchmark. The generator outputs masks, and an
-  evaluator checks novelty under parent symmetries and membership in the
-  requested energy window. Dots in the schematic represent lithium sites.}
+  \caption{The binary mask specifies a vacancy pattern on periodic parent
+  sites (dots). Features use parent coordinates. The 24-site benchmark
+  assigns energies from relaxed endpoints. Each sampled mask is checked for
+  symmetry-aware novelty and membership in the requested energy window.}
   \label{fig:workflow}
 \end{figure}
 
@@ -44,15 +43,13 @@ University of California San Diego}
 \input{sections/results_varad}
 \input{sections/collapse_varad}
 \input{sections/ablations_beihao}
-\clearpage
 \input{sections/conclusion}
 
 \paragraph{Code and data availability.}
 The \href{https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation}{project repository}
 provides training and scoring code, development energy tables, per-fit results,
-and scripts to regenerate the figures and tables. Trained generator checkpoints
-are available with the
-\href{https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/tag/v1.0.0}{versioned release}.
+and scripts to regenerate the figures and tables. Trained generators are archived in the
+\href{https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/tag/v1.0.0}{checkpoint release}.
 
 \clearpage
 \bibliographystyle{plainnat}

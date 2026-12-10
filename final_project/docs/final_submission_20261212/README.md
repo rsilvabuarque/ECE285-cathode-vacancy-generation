@@ -2,7 +2,7 @@
 
 [Paper (PDF)](main.pdf) · [LaTeX source](main.tex) · [Experiment and checkpoint guide](../../../README.md)
 
-The manuscript includes four figures and two tables. Ricardo Silva Buarque contributed the materials background, training data, representations, evaluation and discussion. Varad Kottawar contributed the model, baselines, conditional generation results and radial latent diagnostics. Beihao Gu contributed the ablations, latent interventions and joint energy-and-order comparisons.
+The manuscript has eight body pages, including four figures and two tables, followed by one page of references. Ricardo Silva Buarque contributed the materials background, training data, representations, evaluation and discussion. Varad Kottawar contributed the model, baselines, conditional generation results and radial latent diagnostics. Beihao Gu contributed the ablations, latent interventions and joint energy-and-order comparisons.
 
 To build the PDF, install a TeX distribution with pdfLaTeX, BibTeX, and the standard NeurIPS packages used in the preamble. From the repository root run
 
