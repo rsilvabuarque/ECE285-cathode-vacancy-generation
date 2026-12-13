@@ -1,8 +1,8 @@
-# Final report
+# Manuscript
 
-[Paper (PDF)](main.pdf) · [LaTeX source](main.tex) · [Experiment and checkpoint guide](../../../README.md)
+[Manuscript PDF](main.pdf) · [LaTeX source](main.tex) · [Reproduction guide](../../../REPRODUCE.md)
 
-The manuscript has eight body pages, including four figures and two tables, followed by one page of references. Ricardo Silva Buarque contributed the materials background, training data, representations, evaluation and discussion. Varad Kottawar contributed the model, baselines, conditional generation results and radial latent diagnostics. Beihao Gu contributed the ablations, latent interventions and joint energy-and-order comparisons.
+The manuscript describes conditional generation of vacancy patterns in layered LiCoO₂ and reports energy-window yield, sensitivity to the reference potential, and latent-space interventions.
 
 To build the PDF, install a TeX distribution with pdfLaTeX, BibTeX, and the standard NeurIPS packages used in the preamble. From the repository root run
 
@@ -10,7 +10,7 @@ To build the PDF, install a TeX distribution with pdfLaTeX, BibTeX, and the stan
 bash final_project/docs/final_submission_20261212/build.sh
 ```
 
-Figures and tables are checked in. To regenerate them, install the Python dependencies listed in the [reproduction guide](../../../REPRODUCE.md) and run the following from the root. The first script draws the workflow and the paired latent interventions and writes the two tables. The second draws the 48-site KL trajectories from the saved validation histories. The third uses the archived five-fit statistics to draw the comparison of latent use and energy yield.
+To regenerate the figures and tables from the archived benchmark results, install the dependencies in the [reproduction guide](../../../REPRODUCE.md) and run the following from the repository root.
 
 ```bash
 paper=final_project/docs/final_submission_20261212

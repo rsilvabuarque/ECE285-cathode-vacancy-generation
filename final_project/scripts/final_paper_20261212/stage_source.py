@@ -1,4 +1,4 @@
-"""Verify the archived execution source and the installable instructor package."""
+"""Verify the archived execution source and the installable research package."""
 import argparse
 import hashlib
 import json

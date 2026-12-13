@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "cathode-cvae"
 version = "1.0.0"
-description = "Conditional generation and scoring of periodic lithium vacancy masks for ECE 285"
+description = "Conditional generation and scoring of periodic lithium-vacancy masks"
 requires-python = ">=3.11,<3.14"
 dependencies = ["numpy>=1.26,<3"]
 

@@ -1,6 +1,6 @@
 # Trained vacancy generators
 
-To see the main model work, load its first published fit, request a half-lithiated 24-site structure at the median training energy, and generate eight masks on CPU. The command also checks the eight masks against the corresponding draws saved in the GPU experiment. It takes only the smaller of the two generator archives. [Release v1.0.0](https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/tag/v1.0.0)
+The CPU example draws eight masks from the first released 24-site fit at half lithiation and the median training energy. It compares the generated masks with the corresponding saved GPU draws.
 
 ## Run the CPU example
 
@@ -15,7 +15,7 @@ python -m zipfile -e checkpoints/lco-generators-n24.zip checkpoints
 python checkpoints/sample.py --verify-example --output median_masks.npy
 ```
 
-Without the GitHub CLI, download the ZIP from the linked release and save it under `checkpoints/`. Each row in the output array is a 24-site binary Li occupancy mask. The default example has 12 occupied sites in every row. On the released mixed-reference model (seed 2026111601), four of the eight attempts give distinct eligible SEARCH patterns and two hit the median energy window. These eight draws illustrate the scoring rule. The reported benchmark averages nine windows with 512 attempts per window and five fits. The numerical comparison in the paper uses those budgets.
+With a browser, download the [24-site checkpoints](https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/download/v1.0.0/lco-generators-n24.zip) to `checkpoints/`. Each row in the output array is a 24-site binary Li occupancy mask. The default example has 12 occupied sites in every row. On the released mixed-reference model (seed 2026111601), four of the eight attempts give distinct eligible SEARCH patterns and two hit the median energy window. These eight draws illustrate the scoring rule. The reported benchmark averages nine windows with 512 attempts per window and five fits. The numerical comparison in the paper uses those budgets.
 
 The sampler verifies the trained tensor and configuration digests before loading, and uses restricted PyTorch tensor loading. The first eight masks matched the saved GPU outputs byte-for-byte in the nine N24 checks below. Tiny backend differences near a discrete decision threshold can change an individual proposal across library versions. Use the stored fit-level evidence for the aggregate paper results. [Recorded small CPU examples](cpu_examples.json)
 
@@ -52,7 +52,7 @@ python checkpoints/sample.py --reference uma_static --method d1 --seed 202611130
   --n48-count 24 --n48-bin middle --output n48_masks.npy
 ```
 
-The N48 example demonstrates the saved generator and exact composition. Its historical score requires its original novelty history and surrogate evaluations. The instructor repository provides measured N48 results for those comparisons. A fresh N48 sample from this CPU example receives no energy label.
+The N48 example demonstrates the saved generator and exact composition. Its historical score requires its original novelty history and surrogate evaluations. The [48-site results archive](../final_project/artifacts/final_paper_20261212/results/n48/) provides the measured yields. A fresh N48 sample from this CPU example receives no energy label.
 
 ## What is in the release
 

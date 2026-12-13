@@ -1,8 +1,8 @@
-# Evidence for the ECE 285 final report
+# Benchmark data and results
 
-For the published Table 2 use the [exact six-layer joint scores](draws/joint_check/joint_summary.csv). The [draw-level audit](draws/README.md) preserves and reproduces the original coordinate-based readout and the final symmetry-invariant score on the same masks. The historical tables below retain their original labels. The standalone [instructor release](https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/tag/v1.0.0) supplies trained generator weights.
+For the published Table 2 use the [exact six-layer joint scores](draws/joint_check/joint_summary.csv). The [draw-level audit](draws/README.md) preserves and reproduces the original coordinate-based readout and the final symmetry-invariant score on the same masks. The historical tables below retain their original labels. Trained weights and sampling instructions are listed in the [checkpoint archive](../../../checkpoints/README.md).
 
-The packet contains the numerical inputs to the report figures, matched fit-level evidence, and the data needed to reproduce training and development scoring for the half-lithiated 24-site parent. All paths below are relative to this directory.
+This directory contains figure inputs, paired fit-level measurements, and data for training and development scoring at half lithiation on the 24-site parent. All paths below are relative to this directory.
 
 | Evidence | Start here |
 | --- | --- |

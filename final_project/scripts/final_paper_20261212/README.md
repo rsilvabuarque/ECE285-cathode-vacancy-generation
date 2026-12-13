@@ -2,7 +2,7 @@
 
 The comparison uses a periodic parent with 24 candidate Li sites and 12 occupied sites per structure. The `mixed` energy reference evaluates MACE-relaxed endpoints with UMA. The `uma` and `mace` references each use the same model for relaxation and energy evaluation. All three use the same vacancy identities, with 2,048 TRAIN and 128 VAL masks. The endpoint energy supplies the target for the occupancy generator. The generator outputs vacancy masks on the pristine parent.
 
-The [instructor reproduction guide](../../../REPRODUCE.md) includes a fresh baseline demonstration, final joint-score audit and a map from experiments to evidence.
+The [reproduction guide](../../../REPRODUCE.md) includes a fresh baseline demonstration, final joint-score audit and a map from experiments to evidence.
 
 ## Rebuild the historical result tables
 
@@ -24,7 +24,7 @@ This rebuilds the native-endpoint comparison figure and checks the Markdown agai
 
 ## Train a radial occupancy model from the published survey
 
-Use an approved compute node or a GPU workstation for fitting and generation. Install the project dependencies in a clean Python 3.11 or 3.12 environment with `python -m pip install -e '.[learn]'`. Use a PyTorch build appropriate to your device. The archive staging command verifies the executed source hashes and assembles the fit package in a fresh directory, leaving the installed project available for other work.
+The following fitting and sampling commands use one GPU. Install the project dependencies in a clean Python 3.11 or 3.12 environment with `python -m pip install -e '.[learn]'`. Use a PyTorch build appropriate to your device. The archive staging command verifies the executed source hashes and assembles the fit package in a fresh directory, leaving the installed project available for other work.
 
 ```bash
 python scripts/final_paper_20261212/stage_source.py --output "$ece285_work/source"
@@ -99,4 +99,4 @@ The `archive/` sources preserve the executed analysis and training drivers with 
 
 The recorded run first verified the frozen input roles and hashes. It then fit the same seeds under each label reference, froze all proposals, and scored with cached SEARCH energies. The suite also generated 4,000- and 6,000-update SOAP checkpoints, rebuilt SOAP on a 4,096-row training expansion, and computed latent and prior interventions. Its Slurm layout dispatched fits to separate single-GPU workers. The corresponding task dependencies and budgets are in the archived `campaign.py`.
 
-Exact orchestration and raw proposal replay depend on the original run tree, complete frozen catalogue and archived proposal arrays. The original site inputs and protected TEST labels stay outside the instructor repository. The release supplies representative trained checkpoints and the assessment evidence linked from the repository root. The included TRAIN/VAL surveys support fresh fits, the SEARCH cache supports development assessment, and the per-fit records support the published paired comparison. The original scripts preserve checks for the protected assessment boundary. Keep that boundary and the TRAIN-fitted cutoffs when rerunning the original campaign on its authorized infrastructure.
+Exact orchestration and raw proposal replay depend on the original run tree, complete frozen catalogue and archived proposal arrays. The release supplies trained checkpoints, TRAIN/VAL surveys for refitting, SEARCH energies for development scoring, and per-fit records for paired comparisons. The archived scripts enforce the original split and use TRAIN-fitted cutoffs. The protected TEST labels are excluded from the release.

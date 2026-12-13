@@ -14,8 +14,8 @@ $+7.42\pm1.00$ (CVAE) points here and by $+5.6$ to $+6.2$ under the native
 references. CVAE minus AR is $+0.73\pm1.35$, $+0.33\pm1.40$ and $+0.51\pm1.24$
 points under the three references, small relative to fit-to-fit variation.
 
-\paragraph{Conditioning.} The headline models receive a continuous request: the
-target TRAIN energy percentile. Given only three labels (LOW, MIDDLE, HIGH,
+\paragraph{Conditioning.} The percentile-conditioned models receive the target
+TRAIN energy percentile as a continuous request. Given only three labels (LOW, MIDDLE, HIGH,
 split at the 20th and 80th TRAIN percentiles) and scored on the same nine
 windows, the same architectures yield $17.05\pm0.26\%$ (AR) and
 $16.87\pm0.50\%$ (CVAE), below mutation. Continuous percentiles add
@@ -30,7 +30,7 @@ MACE labels and generating new masks restores $25.01\%$. These results measure
 sensitivity to the surrogate reference on the SEARCH catalogue, not physical
 correctness.
 
-\paragraph{Historical context.} In an earlier frozen 48-site assessment
+\paragraph{Spatial features at 48 sites.} In an earlier frozen 48-site assessment
 ($n=12,24,36$; three energy classes; 278,382-orbit novelty history; three fits),
 adding nearest-shell and distance-decay neighbor summaries to the graph-encoder
 CVAE raised UMA yield from $34.4\%$ to $62.0\%$. On the matched MACE

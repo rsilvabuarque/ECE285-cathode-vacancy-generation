@@ -1,4 +1,4 @@
-"""Verify the checksums and public split contract of the class evidence packet."""
+"""Verify the checksums and public split contract of the benchmark data archive."""
 
 import hashlib
 import json
