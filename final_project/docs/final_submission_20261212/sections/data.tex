@@ -1,10 +1,12 @@
 \section{Data and structural representation}
-In the layered O3 host, the periodic parent fixes the coordinates and order
-of $M$ lithium sites between cobalt--oxygen slabs. A binary mask
-$o\in\{0,1\}^{M}$ retains lithium at sites with $o_i=1$ and removes it at
-$o_i=0$, leaving all other atoms at their parent coordinates. The model
-therefore varies site ordering within O3 at a retained lithium fraction
-$x=n/M$, where $n=\sum_i o_i$.
+We use the O3 form of layered LiCoO$_2$. The O denotes octahedral Li sites,
+each surrounded by six oxygen atoms. The 3 denotes three CoO$_2$ slabs
+per stacking repeat \citep{delmas1980,vanderVen1998}. Fixing this parent
+stacking defines the $M$ candidate Li sites and their symmetry operations.
+A binary mask $o\in\{0,1\}^{M}$ retains lithium where $o_i=1$ and
+removes it where $o_i=0$. The starting geometry keeps all other atoms at
+their parent coordinates. The model varies Li ordering within this host
+at a retained fraction $x=n/M$, where $n=\sum_i o_i$.
 
 \paragraph{N48: fixed-parent labels and latent diagnostics.}
 The Li$_{48}$Co$_{48}$O$_{96}$ parent has $M=48$ lithium sites and 144 fixed

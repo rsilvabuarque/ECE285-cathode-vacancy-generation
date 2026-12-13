@@ -15,6 +15,7 @@ To regenerate the figures and tables from the archived benchmark results, instal
 ```bash
 paper=final_project/docs/final_submission_20261212
 python "$paper/make_figures.py"
+python "$paper/make_figure1.py"
 python "$paper/make_varad_figure.py"
 python "$paper/make_beihao_figure.py"
 bash "$paper/build.sh"

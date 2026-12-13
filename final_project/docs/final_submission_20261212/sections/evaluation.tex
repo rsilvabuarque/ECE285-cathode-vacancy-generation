@@ -40,14 +40,13 @@ counts only orbits that also meet the order criterion. We average the
 
 The six Li planes of this parent are equally spaced. For the final joint
 score we use their exact heights $h_i=\ell_i/6$ with $\ell_i=0,\ldots,5$.
-The original implementation used the decimal coordinates in the structure
-file. Those coordinates split some physically tied values of $P$ across a
-quartile boundary. Ties are common: in the middle mixed-reference energy
-window, 90 of 228 TRAIN masks share the lower order quartile. We recomputed
-the order quartiles on TRAIN and rescored the same 414,720 joint attempts
-after generation. The exact-plane score is invariant under all 288 parent
-permutations. The generators, requests sent to them, and energy windows
-are those of the original experiment.
+Exact heights keep tied values of $P$ together at the quartile
+boundaries. Rounding the coordinates can split these ties. Ties are common: in the middle mixed-reference energy
+window, 90 of 228 TRAIN masks share the lower order quartile. We compute
+the order quartiles on TRAIN and score 414,720 joint attempts. This
+exact-plane score is invariant under all 288 parent permutations.
+A paired comparison uses the same proposals and energy windows with
+quartiles computed from the rounded coordinate heights.
 
 TRAIN determines feature scaling, quantiles, probe directions, and
 calibrated latent proposals. We evaluate generated masks on the regularly

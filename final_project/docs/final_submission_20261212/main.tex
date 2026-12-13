@@ -1,6 +1,9 @@
 \documentclass{article}
 \PassOptionsToPackage{numbers,sort&compress}{natbib}
 \usepackage[preprint]{neurips_2025}
+\makeatletter
+\renewcommand{\@notice}{}
+\makeatother
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb,booktabs,tabularx,graphicx,microtype}
@@ -14,6 +17,10 @@ University of California San Diego}
 \newcommand{\E}{\mathbb E}
 
 \begin{document}
+\setlength{\parskip}{3.0pt}
+\setlength{\textfloatsep}{4.5pt plus 2pt minus 2pt}
+\setlength{\intextsep}{4.5pt plus 2pt minus 2pt}
+\setlength{\floatsep}{4.5pt plus 2pt minus 2pt}
 \maketitle
 
 \begin{abstract}
@@ -21,16 +28,27 @@ University of California San Diego}
 \end{abstract}
 
 \input{sections/introduction}
-\input{sections/data}
-\begin{figure}[t]
+\begin{figure}[!htbp]
   \centering
-  \includegraphics[width=\linewidth]{figures/workflow.pdf}
-  \caption{The binary mask specifies a vacancy pattern on periodic parent
-  sites (dots). Features use parent coordinates. The 24-site benchmark
-  assigns energies from relaxed endpoints. Each sampled mask is checked for
-  symmetry-aware novelty and membership in the requested energy window.}
+  \includegraphics[width=1\linewidth]{figures/figure1_expanded.pdf}
+  \caption{\textbf{Representation, symmetry, and evaluation.}
+  \textbf{(a)} The radial decoder groups periodic Li sites by distance from
+  a candidate site (+) and counts occupied, vacant, and unassigned sites in
+  each shell. SOAP summarizes radial and angular correlations in smoothed
+  Li, Co, and O densities for the completed mask. The two Li-only sketches
+  share shell counts and differ in pair angles.
+  \textbf{(b)} Two Li atoms occupy a periodic four-site chain. Faint dots
+  mark adjacent copies of the cell. A shift with wraparound maps
+  \texttt{1100} to \texttt{1001}. The larger periodic Li--Li separation of
+  \texttt{1010} is preserved by translations and reflections, placing it
+  in a separate orbit.
+  \textbf{(c)} Each sampled mask is canonicalized under parent symmetries
+  and scored against the requested energy window. The 24-site reference
+  energies come from relaxed endpoints.}
   \label{fig:workflow}
 \end{figure}
+\input{sections/data}
+
 
 \section{Conditional generation and evaluation}
 \label{sec:methods}
@@ -43,10 +61,10 @@ University of California San Diego}
 \input{sections/conclusion}
 
 \paragraph{Code and data availability.}
-The \href{https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/tag/v1.0.2}{\underline{reproducibility archive}}
+The \href{https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/tag/v1.0.3}{\underline{reproducibility archive}}
 provides training and evaluation code, development energy tables, per-fit
 results, and scripts to regenerate the figures and tables.
-\href{https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/blob/v1.0.2/checkpoints/README.md}{Trained generator checkpoints} and sampling examples are available at the same version.
+\href{https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/blob/v1.0.3/checkpoints/README.md}{Trained generator checkpoints} and sampling examples are available at the same version.
 
 \clearpage
 \bibliographystyle{plainnat}

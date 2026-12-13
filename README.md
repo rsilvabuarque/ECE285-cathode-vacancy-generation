@@ -2,7 +2,7 @@
 
 **Ricardo Silva Buarque, Beihao Gu, and Varad Kottawar** · University of California San Diego
 
-[Manuscript PDF](https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/download/v1.0.2/manuscript.pdf) · [Reproducibility archive](https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/tag/v1.0.2) · [Reproduction guide](REPRODUCE.md) · [Trained generators](checkpoints/README.md)
+[Manuscript PDF](https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/download/v1.0.3/manuscript.pdf) · [Reproducibility archive](https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/tag/v1.0.3) · [Reproduction guide](REPRODUCE.md) · [Trained generators](checkpoints/README.md)
 
 We ask a generator for a pattern of occupied and vacant lithium sites with a specified Li count and energy rank. A successful proposal must represent a new crystal arrangement under periodic symmetry and fall in the requested energy window. Each distinct success counts once per request. Repeats, training masks, and off-target proposals all consume attempts. A second task asks for an energy window and a particular degree of Li ordering across layers.
 
